@@ -13,12 +13,15 @@ _root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 if _root not in sys.path:
     sys.path.insert(0, _root)
 
-import config
-from dataset import load_split
-from augmentation import balance_train_set
-from classifier import tune_svm, tune_threshold, predict
-from evaluation import compute_metrics
-from baseline import crop_lesion, load_image_and_mask, source_image_ids, l2
+try:
+    import config
+    from dataset import load_split
+    from augmentation import balance_train_set
+    from classifier import tune_svm, tune_threshold, predict
+    from evaluation import compute_metrics
+    from baseline import crop_lesion, load_image_and_mask, source_image_ids, l2
+except ImportError as e:
+    raise ImportError(f"Root modul yuklenemedi: {e} - Deneyleri repo root'undan calistirin") from e
 
 import numpy as np
 import torch

@@ -17,6 +17,7 @@ setuptools==83.0.0
 sympy==1.14.0
 threadpoolctl==3.6.0
 timm
+tqdm
 torch==2.13.0+cu130
 torchvision==0.28.0+cu130
 transformers

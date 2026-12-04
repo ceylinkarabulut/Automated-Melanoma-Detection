@@ -1,17 +1,38 @@
-.venv/
+# Python
 __pycache__/
 *.pyc
+*.pyo
+.venv/
+
+# IDE
 .idea/
+.vscode/
+*.swp
+
+# Data
 data/
+
+# Cache
 cache/
 cache_1000d_fc_kept/
 cache_exp/
 *.npy
+
+# Model weights
 *.pth
 *.pkl
+*.pt
+*.bin
+weights/
 panderm_repo/
 panderm_weights/
-notes.txt
-analyze_enhancement.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Eski dosyalar
 test_preprocessing.py
 test_classifier.py
+notes.txt
+analyze_enhancement.py
