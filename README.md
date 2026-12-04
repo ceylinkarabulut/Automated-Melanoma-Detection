@@ -49,7 +49,3 @@ pip install -r requirements.txt
 ```
 
 A CUDA-capable GPU is used automatically if available (falls back to CPU otherwise).
-
-## Contributors
-
-Team project for an image processing course — feature extraction/pipeline/evaluation, preprocessing, patch enhancement, and dataset handling were split across the team (see `notes.txt`) with the BoVW stage built together.
