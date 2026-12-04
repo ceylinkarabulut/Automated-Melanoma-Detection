@@ -1,4 +1,4 @@
-# 04 — Preprocessing Yöntemleri
+# 04: Preprocessing Yöntemleri
 
 ## Ne Yapıyor?
 En iyi backbone (DINOv2 ViT-L/14) ile farklı preprocessing (ön-işleme) tekniklerini deniyor.
@@ -8,7 +8,7 @@ Amaç: dermoskopi cihazı kaynaklı aydınlatma ve renk farklılıklarını norm
 
 ### Color Constancy (Shades of Gray)
 Farklı dermoskopi cihazlarının yarattığı renk sapmasını azaltır. Finlayson (2004)
-algoritması — Minkowski p-norm ile aydınlatma tahmini yapıp normalize eder.
+algoritması: Minkowski p-norm ile aydınlatma tahmini yapıp normalize eder.
 
 **Parametreler:** `power=6` (Minkowski p-norm derecesi)
 

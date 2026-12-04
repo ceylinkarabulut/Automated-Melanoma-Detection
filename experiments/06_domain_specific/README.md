@@ -1,4 +1,4 @@
-# 06 — Dermatolojiye Özel Modeller
+# 06: Dermatolojiye Özel Modeller
 
 ## Ne Yapıyor?
 Dermatoloji veri setleri üzerinde özel olarak eğitilmiş modellerin feature'larını
@@ -38,4 +38,4 @@ python run.py panderm_large  # PanDerm
   - DINOv2'nin eğitim verisi çok daha büyük (142M görüntü vs dermatoloji veri setleri)
   - Self-supervised objective (DINO) daha transferable feature'lar öğretiyor
   - MONET'in CLIP objective'i sınıflandırma için optimal olmayabilir
-- PanDerm, MONET'ten daha iyi — self-supervised > CLIP bu görevde
+- PanDerm, MONET'ten daha iyi: self-supervised > CLIP bu görevde

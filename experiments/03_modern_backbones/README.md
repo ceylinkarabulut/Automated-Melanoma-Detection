@@ -1,4 +1,4 @@
-# 03 — Modern Backbone Karşılaştırması
+# 03: Modern Backbone Karşılaştırması
 
 ## Ne Yapıyor?
 Farklı modern pretrained modelleri feature extractor olarak kullanıyor.
@@ -37,7 +37,7 @@ python run.py swinv2_base_window12to16_192to256   # Başka bir backbone
 | EVA-02 Large | 0.7658 | 0.5128 | 0.8344 | 0.7717 |
 
 ## Yorum
-- **DINOv2 açık ara en güçlü** — self-supervised pretraining bu görev için en iyi feature üretiyor
-- DINOv2 reg4 en yüksek sensitivity'ye sahip (0.8376) — melanom tespitinde kritik
+- **DINOv2 açık ara en güçlü**: self-supervised pretraining bu görev için en iyi feature üretiyor
+- DINOv2 reg4 en yüksek sensitivity'ye sahip (0.8376), melanom tespitinde kritik
 - EVA-02 ve EfficientNet V2 beklenenden zayıf kaldı
 - CNN vs Transformer: Transformer'lar bu görevde genelde daha iyi

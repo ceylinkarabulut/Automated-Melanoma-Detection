@@ -4,9 +4,14 @@ __pycache__/
 .idea/
 data/
 cache/
+cache_1000d_fc_kept/
+cache_exp/
 *.npy
 *.pth
 *.pkl
+panderm_repo/
+panderm_weights/
+notes.txt
+analyze_enhancement.py
 test_preprocessing.py
 test_classifier.py
-

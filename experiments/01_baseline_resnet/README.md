@@ -1,8 +1,8 @@
-# 01 — Baseline: ResNet-101
+# 01: Baseline - ResNet-101
 
 ## Ne Yapıyor?
 ImageNet üzerinde eğitilmiş ResNet-101'den frozen feature extraction + SVM sınıflandırması.
-Bu, projemizin **referans noktası** — diğer tüm deneyleri buna karşı kıyaslıyoruz.
+Bu, projemizin **referans noktası**. Diğer tüm deneyleri buna karşı kıyaslıyoruz.
 
 ## Pipeline
 1. Lezyon bounding box'ı kırpılır (mask kullanarak)

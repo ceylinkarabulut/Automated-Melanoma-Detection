@@ -1,4 +1,4 @@
-# 02 — Enhancement Maps (Görüntü İyileştirme Haritaları)
+# 02: Enhancement Maps (Görüntü İyileştirme Haritaları)
 
 ## Ne Yapıyor?
 Dermoskopi görüntülerindeki renk bilgisini vurgulamak için PCA, Brightness ve Saturation
@@ -8,7 +8,7 @@ iyileştirilmiş patch'ler elde ediliyor.
 ## Harita Türleri
 - **PCA:** Renk kanallarına PCA uygulayarak baskın olmayan renk varyasyonlarını öne çıkarır
 - **BRI:** Her pikselin parlaklık farklılığını ölçer (kanal ortalamasından sapma)
-- **SAT:** Doygunluğu (saturation) ters çevirir — az doygun bölgelere daha fazla ağırlık
+- **SAT:** Doygunluğu (saturation) ters çevirir, az doygun bölgelere daha fazla ağırlık
 
 ## Çalıştırma
 ```bash

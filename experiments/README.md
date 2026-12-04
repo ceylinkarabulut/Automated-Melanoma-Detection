@@ -1,4 +1,4 @@
-# Experiments — ISIC 2017 Melanoma Detection
+# Experiments: ISIC 2017 Melanoma Detection
 
 Bu klasör, ISIC 2017 melanom tespit projemizin tüm deneylerini düzenli bir yapıda barındırır.
 
@@ -45,7 +45,7 @@ cd experiments/03_modern_backbones
 python run.py vit_large_patch14_dinov2
 ```
 
-Ortak kod `shared/` altında — root'taki modüllerden re-export eder.
+Ortak kod `shared/` altında, root'taki modüllerden re-export eder.
 
 ## Yapı
 

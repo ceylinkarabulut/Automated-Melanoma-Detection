@@ -1,4 +1,4 @@
-"""Ortak modüller — root'taki dosyalardan re-export.
+"""Ortak modüller: root'taki dosyalardan re-export.
 
 Her deney klasöründeki run.py şu şekilde kullanır:
     import sys, os

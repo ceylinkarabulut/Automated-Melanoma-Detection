@@ -1,10 +1,10 @@
-# 05 — Test-Time Augmentation (TTA)
+# 05: Test-Time Augmentation (TTA)
 
 ## Ne Yapıyor?
 Test sırasında her görüntünün 8 dihedral varyantını (4 rotasyon × 2 flip) oluşturur,
 her birinden ayrı feature çıkarır ve ortalamasını alır.
 
-**Mantık:** Dermoskopi görüntülerinde lezyonun yönü anlamsız — model farklı açılardan
+**Mantık:** Dermoskopi görüntülerinde lezyonun yönü anlamsız, model farklı açılardan
 bakarak daha robust bir temsil üretmeli.
 
 ## Dihedral Grup (8 varyant)
@@ -18,7 +18,7 @@ Flip     → 90° → 180° → 270°
 python run.py    # DINOv2 ViT-L/14 + TTA
 ```
 
-**Not:** GPU-yoğun — 518px'de 8 varyant/görüntü = 8× daha fazla hesaplama. ~30.800 feature
+**Not:** GPU-yoğun. 518px'de 8 varyant/görüntü = 8× daha fazla hesaplama. ~30.800 feature
 extraction (3852 görüntü × 8). GPU sıcaklığını izleyin.
 
 ## Sonuçlar (Tuned Threshold)
@@ -32,4 +32,4 @@ extraction (3852 görüntü × 8). GPU sıcaklığını izleyin.
 - TTA vanilla'dan **düşük** (0.8757 vs 0.8895 AUC)
 - DINOv2 zaten rotasyona dayanıklı feature'lar üretiyor (self-supervised eğitim bunu sağlıyor)
 - 8 varyantın ortalaması ayırt edici bilgiyi bulanıklaştırıyor olabilir
-- Sensitivity artıyor (0.70 → 0.77) ama specificity düşüyor (0.87 → 0.84) — net fayda yok
+- Sensitivity artıyor (0.70 → 0.77) ama specificity düşüyor (0.87 → 0.84), net fayda yok
