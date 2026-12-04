@@ -11,7 +11,7 @@ import config
 
 
 def build_model(feature_layer=config.FEATURE_LAYER):
-    """ResNet-101 pretrained, eval(), GPU varsa GPU'da -> model
+    """ResNet-101 pretrained, eval(), on cuda
     feature_layer="avgpool": fc=Identity(), çıktı 2048 boyutlu
     feature_layer="logits":  fc olduğu gibi kalır, çıktı softmax öncesi 1000 boyutlu"""
     if feature_layer not in config.FEATURE_DIMS:
